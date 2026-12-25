@@ -1,0 +1,16 @@
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\bin\Debug\net10.0\collections.exe
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\bin\Debug\net10.0\collections.deps.json
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\bin\Debug\net10.0\collections.runtimeconfig.json
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\bin\Debug\net10.0\collections.runtimeconfig.dev.json
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\bin\Debug\net10.0\collections.dll
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\bin\Debug\net10.0\collections.pdb
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\obj\Debug\net10.0\collections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\obj\Debug\net10.0\collections.AssemblyInfoInputs.cache
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\obj\Debug\net10.0\collections.AssemblyInfo.cs
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\obj\Debug\net10.0\collections.csproj.CoreCompileInputs.cache
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\obj\Debug\net10.0\collections.dll
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\obj\Debug\net10.0\refint\collections.dll
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\obj\Debug\net10.0\collections.pdb
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\obj\Debug\net10.0\collections.genruntimeconfig.cache
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\obj\Debug\net10.0\ref\collections.dll
+C:\Users\AdminOS\OneDrive\Desktop\Route\collections\collections\obj\Debug\net10.0\collecti.2A54993D.Up2Date
